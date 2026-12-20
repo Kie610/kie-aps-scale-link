@@ -10,7 +10,9 @@ goal: APS 6.x が切り離した Humanoid ボーンの Scale アニメーショ�
 ## State
 
 complete:
+- C: 2026-12-21 0.1.0 を GitHub Release で公開し、VPM の配布リストに載ったことを確認した（利用者の承認済み）
 - C: 0.1.0 の実装。APS が切り離した元ボーンの `m_LocalScale` カーブを、そのボーンの Driver へ付け替える。Constraint は追加しない
+- C: 2026-12-21 利用者が実アバターへ 0.1.0 を導入し（kieApsGate 1.1.0 と併用）、VRChat で目を閉じたときの瞳の貫通が直ったと報告した
 
 verified:
 - C: 2026-12-21 — evidence: status=PASS; kind=runtime; command=Unity.exe -batchmode -projectPath avatar-dev -executeMethod ApsScaleLinkProbe.Run (-quit なし); environment=Unity 2022.3.22f1, APS 6.2.0, Milfy Variant の複製; scope=ビルド結果の Scale と位置 (Neck+Head・Head のみ・Neck のみ・対照 2 種); counts=passed=32, failed=0, skipped=0, not-run=0
@@ -18,7 +20,7 @@ verified:
 - C: 2026-12-21 — evidence: status=PASS; kind=runtime; command=ApsScaleLinkProbe.RunWithGate; environment=同上, kieApsGate 1.1.0 併用; scope=上の 2 項目と同じ; counts=passed=52, failed=0, skipped=0, not-run=0
 
 not-run:
-- U: U1 VRChat 実機での見た目（目を閉じたときの瞳、一人称表示、APS の体固定中）と、利用者の実アバターでのビルドは未確認
+- U: U1 VRChat 実機での一人称表示、APS の体固定中の見た目は、個別の確認報告を受けていない
 
 ## Decisions
 
@@ -27,7 +29,7 @@ not-run:
 
 ## Next
 
-- 利用者のアバターへ導入し、VRChat で目を閉じたときの瞳と頭の大きさを確かめる — blocked-by: U1
+- APS の更新で骨格の組み方が変わったら、`ApsScaleLinkProbe` で再検証する — blocked-by: none
 
 ## Paths
 
