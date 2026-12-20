@@ -1,0 +1,19 @@
+{
+    "name": "com.kie.kie-aps-scale-link.Editor",
+    "rootNamespace": "Kie.ApsScaleLink",
+    "references": [
+        "nadena.dev.ndmf",
+        "com.kie.kie-aps-scale-link.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

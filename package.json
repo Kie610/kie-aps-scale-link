@@ -1,0 +1,18 @@
+{
+  "name": "com.kie.kie-aps-scale-link",
+  "displayName": "kieApsScaleLink",
+  "version": "0.1.0",
+  "description": "Moves scale animations of humanoid bones separated by AvatarPoseSystem onto the APS Drivers, so child bones (eyes, head, lower legs) follow the parent scale again.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "author": {
+    "name": "Kie",
+    "email": "64377537+Kie610@users.noreply.github.com",
+    "url": "https://github.com/Kie610"
+  },
+  "changelogUrl": "https://github.com/Kie610/kie-aps-scale-link/blob/main/CHANGELOG.md",
+  "vpmDependencies": {
+    "com.vrchat.avatars": "^3.7.0",
+    "nadena.dev.ndmf": "^1.14.0"
+  }
+}
